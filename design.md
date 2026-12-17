@@ -2,11 +2,11 @@
 
 
 
-\*\*Project:\*\* Procurement and Price Analytics  
+\*\*Project:\*\* Procurement and Price Analytics
 
-\*\*Client:\*\* Girna Valley Farmer Producer Company Ltd.  
+\*\*Client:\*\* Girna Valley Farmer Producer Company Ltd.
 
-\*\*Release:\*\* 1.0  
+\*\*Release:\*\* 1.0
 
 \*\*Status:\*\* Draft – Pending Client Approval
 
@@ -210,11 +210,11 @@ Development beyond the first data slice will remain paused until written approva
 
 
 
-\*\*Approval Status:\*\* Pending  
+\*\*Approval Status:\*\* Pending
 
-\*\*Client Contact:\*\* Swati Pawar  
+\*\*Client Contact:\*\* Swati Pawar
 
-\*\*Submission Date:\*\* To be recorded after sending  
+\*\*Submission Date:\*\* To be recorded after sending
 
 \*\*Approval Date:\*\* Pending
 
