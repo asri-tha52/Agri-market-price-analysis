@@ -1,18 +1,18 @@
-\# HarvestIQ – Design Document
+# HarvestIQ – Design Document
 
 
 
-\*\*Project:\*\* Procurement and Price Analytics
+**Project:** Procurement and Price Analytics
 
-\*\*Client:\*\* Girna Valley Farmer Producer Company Ltd.
+**Client:** Girna Valley Farmer Producer Company Ltd.
 
-\*\*Release:\*\* 1.0
+**Release:** 1.0
 
-\*\*Status:\*\* Draft – Pending Client Approval
+**Status:** Draft – Pending Client Approval
 
 
 
-\## 1. Purpose
+## 1. Purpose
 
 
 
@@ -24,19 +24,19 @@ The solution will use Python, DuckDB, Pandas, Pandera, Parquet and Streamlit.
 
 
 
-\## 2. Data Flow
+## 2. Data Flow
 
 
 
-1\. \*\*Input files:\*\* Twelve monthly purchase and sales CSV files (December 2025 to November 2026), along with daily onion market prices and arrivals from Agmarknet for Lasalgaon and Pimpalgaon.
+1\. **Input files:** Twelve monthly purchase and sales CSV files (December 2025 to November 2026), along with daily onion market prices and arrivals from Agmarknet for Lasalgaon and Pimpalgaon.
 
-2\. \*\*Cleaning steps:\*\* Load files without manually editing raw data; standardize dates, transaction types, varieties, grades and quantity units; identify duplicates, test rows, missing values and invalid records; validate and document corrections.
+2\. **Cleaning steps:** Load files without manually editing raw data; standardize dates, transaction types, varieties, grades and quantity units; identify duplicates, test rows, missing values and invalid records; validate and document corrections.
 
-3\. \*\*Output tables:\*\* Clean transaction, member-code, village, centre, market, calendar and daily market-price tables. These will support procurement, sales, payment and storage analysis.
+3\. **Output tables:** Clean transaction, member-code, village, centre, market, calendar and daily market-price tables. These will support procurement, sales, payment and storage analysis.
 
 
 
-\## 3. Technology and Architecture
+## 3. Technology and Architecture
 
 
 
@@ -56,7 +56,7 @@ The solution will use Python, DuckDB, Pandas, Pandera, Parquet and Streamlit.
 
 
 
-\## 4. Data Cleaning and Business Rules
+## 4. Data Cleaning and Business Rules
 
 
 
@@ -78,7 +78,7 @@ The solution will use Python, DuckDB, Pandas, Pandera, Parquet and Streamlit.
 
 
 
-\## 5. Output Tables
+## 5. Output Tables
 
 
 
@@ -102,7 +102,7 @@ The solution will use Python, DuckDB, Pandas, Pandera, Parquet and Streamlit.
 
 
 
-\## 6. Key Measures
+## 6. Key Measures
 
 
 
@@ -132,7 +132,7 @@ Grade comparison rules:
 
 
 
-\## 7. Data Validation Checks
+## 7. Data Validation Checks
 
 
 
@@ -156,7 +156,7 @@ Grade comparison rules:
 
 
 
-\## 8. Dashboard and Reporting
+## 8. Dashboard and Reporting
 
 
 
@@ -178,7 +178,7 @@ The findings report will contain traceable business findings, supported by the c
 
 
 
-\## 9. Acceptance and Reproducibility
+## 9. Acceptance and Reproducibility
 
 
 
@@ -198,7 +198,7 @@ The findings report will contain traceable business findings, supported by the c
 
 
 
-\## 10. Client Approval and Development Plan
+## 10. Client Approval and Development Plan
 
 
 
@@ -210,11 +210,11 @@ Development beyond the first data slice will remain paused until written approva
 
 
 
-\*\*Approval Status:\*\* Pending
+**Approval Status:** Pending
 
-\*\*Client Contact:\*\* Swati Pawar
+**Client Contact:** Swati Pawar
 
-\*\*Submission Date:\*\* To be recorded after sending
+**Submission Date:** To be recorded after sending
 
-\*\*Approval Date:\*\* Pending
+**Approval Date:** Pending
 
